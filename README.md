@@ -7,4 +7,5 @@ Throughout tests on `THEOplayer` and `Player by Omakase`, we found that the play
 - Ignored the custom `STYLE` blocks (especially affecting the functionality of the `<lang>` and `<v>` tags).
 - Struggled with the `vertical:rl line:-1` Japanese display.
 - Did not honour the inline timestamps.
+
 The `REGION` functionality was not verified, as Firefox and Safari support is out of scope.
